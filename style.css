@@ -1,0 +1,120 @@
+.head{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+body{
+    background-color: rgb(245, 180, 214);
+}
+.h1{
+    text-align: center;
+}
+.aboutme{
+    font-size: 40px;
+    border-style: double;
+    text-align: center;
+}
+
+.logo{
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 30px;
+}
+.hobbies{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: aliceblue;
+    text-size-adjust: 50px;
+}
+
+
+.n{
+    color: brown;
+    font-size: 30px;
+
+}
+.ending{
+    border-style: dotted;
+    text-align: center;
+}
+.conc{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+}
+.end{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    color: rgb(245, 61, 61);
+    outline-color: red;
+    text-align: center;
+    outline: auto;
+}
+.mypict{
+    width: 10%;
+    
+}.head{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+body{
+    background-color: rgb(241, 233, 223);
+}
+.h1{
+    text-align: center;
+}
+.mything{
+    font-size: 40px;
+    border-style: double;
+    text-align: center;
+}
+
+.logo{
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 30px;
+}
+.msg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    color: aliceblue;
+    text-size-adjust: 50px;
+}
+
+
+.n{
+    color: rgb(25, 4, 53);
+    font-size: 30px;
+
+}
+.ending{
+    border-style: double;
+    text-align: center;
+}
+.conc{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+}
+.end{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: rgb(167, 98, 143);
+    outline-color: rgb(31, 35, 45);
+    text-align: center;
+    border-radius: 1000px;
+    border-style: dashed;
+   
+}
+.mypict{
+    width: 40%;
+}
